@@ -1,6 +1,6 @@
 - [[Home|Home]]
 - Installation
-    - Classic Install
-    - Modern Install
-- Solution Architecture
-- Configuration
+    - [[Classic Install|Classic Install]]
+    - [[Modern Install|Modern Install]]
+- [[Solution Architecture|Solution Architecture]]
+- [[Configuration|Configuration]]
