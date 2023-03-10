@@ -1,0 +1,6 @@
+- [[Home|Home]]
+- Installation
+    - Classic Install
+    - Modern Install
+- Solution Architecture
+- Configuration
